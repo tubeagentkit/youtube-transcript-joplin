@@ -1,0 +1,17 @@
+{
+	"manifest_version": 1,
+	"id": "com.getyoutubetranscript.joplin",
+	"app_min_version": "3.0",
+	"version": "0.1.0",
+	"name": "YouTube Transcript",
+	"description": "Insert a YouTube video's transcript at the cursor, or create a new note from it. Needs a getyoutubetranscript.com API key.",
+	"author": "tubeagentkit",
+	"homepage_url": "https://getyoutubetranscript.com",
+	"repository_url": "https://github.com/tubeagentkit/youtube-transcript-joplin",
+	"keywords": ["youtube", "transcript", "captions", "subtitles", "video", "notes"],
+	"categories": ["productivity"],
+	"platforms": ["desktop"],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {}
+}
