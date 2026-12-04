@@ -23,7 +23,7 @@ All three are in the **Tools** menu and the command palette.
 
 ## Pricing
 
-This plugin needs a getyoutubetranscript.com API key. Each successful transcript uses 1 credit, and failed requests use none. Paid plans start at $5 a month. See [pricing](https://getyoutubetranscript.com/pricing).
+This plugin needs a getyoutubetranscript.com API key. Each successful transcript uses 1 credit, and failed requests use none. For plans and credits, see [pricing](https://getyoutubetranscript.com/pricing).
 
 ## Network use and privacy
 
