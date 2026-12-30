@@ -167,7 +167,7 @@ async function registerSettings() {
       type: SettingItemType.String,
       value: "",
       label: "Caption language",
-      description: "A language code such as en, es or ja. Leave empty to use the video's default.",
+      description: "A language code such as en, es or ja. Leave empty for English first, then another language the video has.",
     },
     [SETTING.timestamps]: {
       section: SECTION,

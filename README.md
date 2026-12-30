@@ -18,7 +18,7 @@ All three are in the **Tools** menu and the command palette.
 ## Settings
 
 - **API key:** stored as a secure setting, in your system keychain where Joplin supports it.
-- **Caption language:** a code such as `en`, `es` or `ja`. Empty uses the video's default.
+- **Caption language:** a code such as `en`, `es` or `ja`. Empty asks for English first, then another language the video has.
 - **Timestamps:** adds a clickable timestamp to every line.
 
 ## Pricing
